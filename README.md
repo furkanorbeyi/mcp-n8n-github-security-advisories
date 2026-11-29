@@ -126,7 +126,7 @@ Download `n8n-workflow.json` from this repository and import it directly into n8
     "score": 7.6
   },
   "_sourceUrl": "https://api.github.com/advisories?per_page=25",
-  "_extractedAt": "2026-11-28T11:32:15.011Z"
+  "_extractedAt": "2026-11-29T14:32:57.224Z"
 }
 ```
 
